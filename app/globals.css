@@ -2,8 +2,29 @@
 @tailwind components;
 @tailwind utilities;
 
-/* ─── Classic (default dark terminal) ─────────────────── */
+/* ─── Deep Purple (default) ──────────────────────────── */
 :root,
+[data-theme="deep-purple"] {
+  --terminal-background: #1a0a2e;
+  --terminal-foreground: #d4c4f0;
+  --terminal-border: #6b3fa0;
+  --terminal-green: #7cff7c;
+  --terminal-cyan: #a78bfa;
+  --terminal-yellow: #fbbf24;
+  --terminal-red: #f87171;
+  --terminal-magenta: #e879f9;
+  --terminal-blue: #818cf8;
+  --terminal-white: #f3e8ff;
+  --terminal-bright-black: #7e5baa;
+  --terminal-bright-red: #fca5a5;
+  --terminal-bright-green: #a7f3d0;
+  --terminal-bright-yellow: #fde68a;
+  --terminal-bright-blue: #a5b4fc;
+  --terminal-bright-magenta: #f0abfc;
+  --terminal-bright-cyan: #c4b5fd;
+}
+
+/* ─── Classic (dark terminal) ────────────────────────── */
 [data-theme="classic"] {
   --terminal-background: #0C0C0C;
   --terminal-foreground: #CCCCCC;
@@ -64,27 +85,6 @@
   --terminal-bright-blue: #4a7fb5;
   --terminal-bright-magenta: #a02870;
   --terminal-bright-cyan: #1a8a82;
-}
-
-/* ─── Deep Purple ────────────────────────────────────── */
-[data-theme="deep-purple"] {
-  --terminal-background: #1a0a2e;
-  --terminal-foreground: #d4c4f0;
-  --terminal-border: #6b3fa0;
-  --terminal-green: #7cff7c;
-  --terminal-cyan: #a78bfa;
-  --terminal-yellow: #fbbf24;
-  --terminal-red: #f87171;
-  --terminal-magenta: #e879f9;
-  --terminal-blue: #818cf8;
-  --terminal-white: #f3e8ff;
-  --terminal-bright-black: #7e5baa;
-  --terminal-bright-red: #fca5a5;
-  --terminal-bright-green: #a7f3d0;
-  --terminal-bright-yellow: #fde68a;
-  --terminal-bright-blue: #a5b4fc;
-  --terminal-bright-magenta: #f0abfc;
-  --terminal-bright-cyan: #c4b5fd;
 }
 
 /* ─── Amber CRT ──────────────────────────────────────── */

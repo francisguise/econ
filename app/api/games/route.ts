@@ -13,6 +13,7 @@ export async function GET(request: Request) {
   let query = supabase
     .from('games')
     .select('*, game_players(id, user_id, player_name, player_emoji)')
+    .eq('game_mode', 'standard')
     .order('created_at', { ascending: false })
     .limit(50)
 

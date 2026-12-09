@@ -504,27 +504,31 @@ function ActiveGame({
             </div>
           </Panel>
 
-          {/* Submit button */}
-          {!hasSubmitted && (
-            <button
-              onClick={onSubmit}
-              className="w-full py-2 bg-terminal-green text-terminal-background font-bold text-sm hover:bg-terminal-green/80"
-            >
-              {boxChars.play} Submit Policies
-            </button>
-          )}
-          {hasSubmitted && game.resolutionMode === 'timer' && (
-            <button
-              onClick={onSubmit}
-              className="w-full py-2 bg-terminal-cyan text-terminal-background font-bold text-sm hover:bg-terminal-cyan/80"
-            >
-              {boxChars.play} Resubmit Policies
-            </button>
-          )}
-          {hasSubmitted && game.resolutionMode !== 'timer' && (
-            <div className="text-center py-2 text-terminal-green text-sm border border-terminal-green">
-              ✓ Policies Submitted — Waiting for all players
-            </div>
+          {/* Submit button — only shown when not on cabinet tab (cabinet panel has its own) */}
+          {activeTab !== 'cabinet' && (
+            <>
+              {!hasSubmitted && (
+                <button
+                  onClick={onSubmit}
+                  className="w-full py-2 bg-terminal-green text-terminal-background font-bold text-sm hover:bg-terminal-green/80"
+                >
+                  {boxChars.play} Submit Policies
+                </button>
+              )}
+              {hasSubmitted && game.resolutionMode === 'timer' && (
+                <button
+                  onClick={onSubmit}
+                  className="w-full py-2 bg-terminal-cyan text-terminal-background font-bold text-sm hover:bg-terminal-cyan/80"
+                >
+                  {boxChars.play} Resubmit Policies
+                </button>
+              )}
+              {hasSubmitted && game.resolutionMode !== 'timer' && (
+                <div className="text-center py-2 text-terminal-green text-sm border border-terminal-green">
+                  ✓ Policies Submitted — Waiting for all players
+                </div>
+              )}
+            </>
           )}
         </div>
       </div>

@@ -15,6 +15,7 @@ function mapGame(data: Record<string, unknown>): Game {
     quarterDurationSeconds: data.quarter_duration_seconds as number,
     visibilityMode: data.visibility_mode as Game['visibilityMode'],
     resolutionMode: (data.resolution_mode || 'timer') as Game['resolutionMode'],
+    gameMode: (data.game_mode || 'standard') as Game['gameMode'],
     maxPlayers: data.max_players as number,
     scoringPreset: data.scoring_preset as Game['scoringPreset'],
     scoringWeights: data.scoring_weights as Game['scoringWeights'],

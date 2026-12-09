@@ -53,4 +53,4 @@ export const themes: ThemeDefinition[] = [
   },
 ]
 
-export const DEFAULT_THEME: ThemeId = 'classic'
+export const DEFAULT_THEME: ThemeId = 'deep-purple'

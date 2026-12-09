@@ -88,6 +88,12 @@ function LobbyView({ onDemo, onCreate }: { onDemo: () => void; onCreate: () => v
             {boxChars.play} Create Multiplayer Game
           </button>
           <button
+            onClick={() => router.push('/ai-wars')}
+            className="block w-full text-left px-4 py-2 text-terminal-yellow hover:bg-terminal-bright-black transition-colors font-bold"
+          >
+            {boxChars.play} AI Wars (LLM vs LLM)
+          </button>
+          <button
             onClick={handleSignOut}
             className="block w-full text-left px-4 py-2 text-terminal-red hover:bg-terminal-bright-black transition-colors font-bold"
           >
@@ -491,7 +497,7 @@ function DemoGame({ onBack }: { onBack: () => void }) {
                 {boxChars.lightShade.repeat(Math.max(0, 20 - Math.round((store.quarter / store.totalQuarters) * 20)))}
                 {' '}{Math.min(100, Math.round((store.quarter / store.totalQuarters) * 100))}%
               </div>
-              {!store.gameOver && (
+              {!store.gameOver && activeTab !== 'cabinet' && (
                 <button
                   onClick={store.advanceQuarter}
                   className="w-full py-2 bg-terminal-green text-terminal-background font-bold text-sm hover:bg-terminal-green/80"

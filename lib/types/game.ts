@@ -30,6 +30,8 @@ export const SCORING_PRESETS: Record<ScoringPreset, ScoringWeights> = {
   custom: { gdpGrowth: 0.25, gdpPerCapitaGrowth: 0.25, populationGrowth: 0.25, stabilityScore: 0.25 },
 }
 
+export type GameMode = 'standard' | 'ai_wars'
+
 export interface Game {
   id: string
   name: string
@@ -42,6 +44,7 @@ export interface Game {
   maxPlayers: number
   scoringPreset: ScoringPreset
   scoringWeights: ScoringWeights
+  gameMode: GameMode
   createdBy: string
   createdAt: string
   updatedAt: string
